@@ -2,7 +2,7 @@
 
 One message and four steps to look at a Claude Code skill **before** you use it.
 
-Video: https://youtu.be/VIDEO_ID
+Video: https://youtu.be/E_-Pjc4IJVk
 
 ```text
 Before you use this skill, read every file in it and list anything it does that I did not ask for. Then stop and wait for my OK.
